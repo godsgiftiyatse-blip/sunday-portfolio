@@ -1,0 +1,99 @@
+.projects {
+  padding:100px 0;
+}
+
+
+.projects-grid {
+
+  display:grid;
+
+  grid-template-columns:repeat(2,1fr);
+
+  gap:30px;
+
+}
+
+
+.project-card {
+
+  padding:35px;
+
+  transition:transform 0.3s ease;
+
+}
+
+
+.project-card:hover {
+
+  transform:translateY(-8px);
+
+}
+
+
+.project-card h3 {
+
+  font-size:1.4rem;
+
+  margin-bottom:15px;
+
+}
+
+
+.project-card p {
+
+  color:var(--text-secondary);
+
+  line-height:1.7;
+
+  margin-bottom:25px;
+
+}
+
+
+
+.project-tags {
+
+  display:flex;
+
+  flex-wrap:wrap;
+
+  gap:10px;
+
+}
+
+
+
+.project-tags span {
+
+  padding:7px 14px;
+
+  border-radius:20px;
+
+  background:rgba(56,189,248,0.1);
+
+  color:var(--primary-light);
+
+  font-size:0.9rem;
+
+}
+
+
+
+/* Mobile */
+
+@media(max-width:700px){
+
+  .projects {
+
+    padding:70px 0;
+
+  }
+
+
+  .projects-grid {
+
+    grid-template-columns:1fr;
+
+  }
+
+}

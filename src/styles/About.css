@@ -1,0 +1,104 @@
+.about {
+  padding: 100px 0;
+}
+
+
+.section-title {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+
+.section-title h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+
+.section-title p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+
+/* About Layout */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+
+.about-card,
+.about-highlight {
+  padding: 35px;
+}
+
+
+.about-card p {
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+
+/* Highlight Card */
+
+.about-highlight h3 {
+  font-size: 1.4rem;
+  margin-bottom: 25px;
+}
+
+
+.about-highlight ul {
+  list-style: none;
+  padding: 0;
+}
+
+
+.about-highlight li {
+  margin-bottom: 18px;
+  padding-left: 25px;
+  position: relative;
+  color: var(--text-secondary);
+}
+
+
+.about-highlight li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--primary-light);
+  font-weight: bold;
+}
+
+
+
+/* Mobile */
+
+@media(max-width:900px){
+
+  .about {
+    padding: 70px 0;
+  }
+
+
+  .section-title h2 {
+    font-size: 2rem;
+  }
+
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .about-card,
+  .about-highlight {
+    padding: 25px;
+  }
+
+}

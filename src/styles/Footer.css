@@ -1,0 +1,21 @@
+.footer {
+  padding: 40px 0;
+  border-top: 1px solid var(--border);
+  background: var(--bg-secondary);
+  text-align: center;
+}
+
+.footer-container h3 {
+  font-family: var(--font-heading);
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.footer-container p {
+  color: var(--text-muted);
+}
+
+.copyright {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
