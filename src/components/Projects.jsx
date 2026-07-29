@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import "../styles/Projects.css";
 
 function Projects() {
@@ -6,88 +7,65 @@ function Projects() {
     {
       title: "SwiftPay UX Redesign",
       description:
-        "A UX redesign project focused on improving usability through UX audits, wireframes, and interactive prototypes.",
-      tags: [
-        "UX Audit",
-        "Wireframes",
-        "Prototyping"
-      ]
+        "A UX redesign focused on improving usability through UX audits, wireframes, and interactive prototypes.",
+      tags: ["UX Audit", "Wireframes", "Prototyping"]
     },
 
     {
       title: "QA Portfolio",
       description:
-        "A software quality assurance portfolio containing test plans, test cases, bug reports, and defect documentation.",
-      tags: [
-        "Manual Testing",
-        "Test Cases",
-        "Bug Reports"
-      ]
+        "A software quality assurance portfolio containing test plans, bug reports, and detailed test documentation.",
+      tags: ["Manual Testing", "Test Cases", "Bug Reports"]
     },
 
     {
       title: "Sales Dashboard",
       description:
-        "An Excel-based dashboard that transforms sales data into meaningful reports and business insights.",
-      tags: [
-        "Excel",
-        "KPIs",
-        "Data Visualization"
-      ]
+        "An Excel dashboard transforming raw sales data into interactive reports and business insights.",
+      tags: ["Excel", "KPIs", "Data Visualization"]
     },
 
     {
       title: "LabLink",
       description:
-        "A healthcare platform concept designed to improve communication between laboratories and healthcare providers.",
-      tags: [
-        "Product Concept",
-        "UX Design",
-        "Healthcare"
-      ]
+        "A healthcare platform concept improving communication between laboratories and healthcare providers.",
+      tags: ["Healthcare", "UX Design", "Product Concept"]
     }
   ];
 
-
   return (
-
     <section className="projects" id="projects">
 
       <div className="container">
 
-
         <div className="section-title">
 
-          <h2>
-            Featured Projects
-          </h2>
+          <h2>Featured Projects</h2>
 
           <p>
             Selected projects demonstrating design,
-            quality assurance, and data analysis skills.
+            software quality assurance, and data analysis.
           </p>
 
         </div>
-
-
 
         <div className="projects-grid">
 
           {projects.map((project, index) => (
 
-            <div className="project-card card" key={index}>
+            <motion.div
+              className="project-card card"
+              key={index}
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: index * 0.15 }}
+              viewport={{ once: true }}
+              whileHover={{ y: -8 }}
+            >
 
+              <h3>{project.title}</h3>
 
-              <h3>
-                {project.title}
-              </h3>
-
-
-              <p>
-                {project.description}
-              </p>
-
-
+              <p>{project.description}</p>
 
               <div className="project-tags">
 
@@ -101,21 +79,17 @@ function Projects() {
 
               </div>
 
-
-            </div>
+            </motion.div>
 
           ))}
 
         </div>
 
-
       </div>
 
     </section>
-
   );
 
 }
-
 
 export default Projects;
